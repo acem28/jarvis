@@ -1,0 +1,25 @@
+# Agent config: login, Telegram token + allowlist, Google OAuth keys, session history. Never commit.
+.claude-config/
+.claude/scheduled_tasks.lock
+
+# Data and secrets
+.env
+.env.*
+!.env.example
+Jarvis-Data/
+owner-attendance/
+*.xlsx
+*.docx
+*.oga
+*.ogg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

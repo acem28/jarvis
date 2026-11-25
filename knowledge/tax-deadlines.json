@@ -1,0 +1,17 @@
+{
+  "checked": "2026-11-17",
+  "confirmed_by_accountant": false,
+  "note": "Read by jarvis_xl.py tax-calendar. A weekend deadline moves to Monday (public holidays are not handled). Profit tax prepayments are left out until the accountant says which regime the company is in (monthly 15th, quarterly, or 0% small business). See taksat-shqiperi.md.",
+  "deadlines": [
+    {"type": "TVSH: librat e shitjes/blerjes", "day": 11, "months": "all", "period": "previous_month",
+     "source": "PwC Worldwide Tax Summaries, Albania (reviewed 22.07.2026): VAT books by the 11th"},
+    {"type": "TVSH: deklarata + pagesa", "day": 14, "months": "all", "period": "previous_month",
+     "source": "Ligji 92/2014 per TVSH; PwC Albania: return and payment by the 14th of the following month"},
+    {"type": "Listepagesa + sigurime shoqerore/shendetesore + tatimi mbi pagen", "day": 20, "months": "all", "period": "previous_month",
+     "source": "Ligji 9920/2008 per procedurat tatimore; DPT/ATSH kalendari tatimor: by the 20th of the following month"},
+    {"type": "Tatimi mbi fitimin: deklarata vjetore + diferenca", "day": 31, "months": [3], "period": "previous_year",
+     "source": "Ligji 29/2023 per tatimin mbi te ardhurat; PwC Albania: final CIT return by 31 March"},
+    {"type": "Pasqyrat financiare ne QKB", "day": 31, "months": [7], "period": "previous_year",
+     "source": "Ligji 25/2018 per kontabilitetin dhe pasqyrat financiare: by 31 July"}
+  ]
+}
